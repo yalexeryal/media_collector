@@ -1,0 +1,88 @@
+# --- Настройки типов файлов ---
+extensions:
+  media:
+    - .jpg
+    - .jpeg
+    - .png
+    - .gif
+    - .bmp
+    - .tiff
+    - .tif
+    - .webp
+    - .heic
+    - .raw
+    - .mp4
+    - .mov
+    - .avi
+    - .avif
+    - .mkv
+    - .wmv
+    - .flv
+    - .webm
+    - .jpegxl
+    - .psd
+    - .xcf
+    - .svg
+    - .eps
+    - .ai
+    - .pdf
+    - .cr2
+    - .cr3
+    - .nef
+    - .arw
+    - .raf
+    - .dng
+    - .wmv
+    - .flv
+    - .3gp
+    - .ts
+    - .mts
+    - .m2ts
+    - .mxf
+    - .vob
+  documents:
+    - .pdf
+    - .doc
+    - .docx
+    - .xls
+    - .xlsx
+    - .ppt
+    - .pptx
+    - .txt
+    - .rtf
+    - .odt
+    - .ods
+    - .odp
+    - .csv
+    - .epub
+    - .mobi
+    - .djvu
+    - .pdf
+    - .csv
+    - .tsv
+    - .json
+    - .xml
+    - .yaml
+    - .yml
+    - .azw3
+    - .fb2
+    - .prc
+    - .lit
+
+# --- Списки исключаемых папок (только имена) ---
+excluded_folders:
+  media:
+    - $RECYCLE.BIN
+    - System Volume Information
+    - Windows
+    - Program Files
+    - Program Files (x86)
+    - Media_Collection
+  documents:
+    - $RECYCLE.BIN
+    - System Volume Information
+    - Windows
+    - Program Files
+    - Program Files (x86)
+    - AppData
+    - Documents_Collection
